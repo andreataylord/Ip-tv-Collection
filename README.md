@@ -42,26 +42,26 @@ https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_EPG_COM
 *This repository uses a custom GitHub Action bot to ping the Live TV channels and verify their uptime every single night! (Movies/VODs are excluded from the ping to ensure ultra-fast nightly checks).*
 
 <!-- STATS:START -->
-> **Last Checked:** 2026-11-29 05:29 AM (BST)
+> **Last Checked:** 2026-11-29 09:31 AM (BST)
 > *Next check scheduled for 12:00 AM tonight.*
 
 | Status | Count | Percentage | Description |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Active** | **2900** | 40.2% | Online and streaming globally. |
+| 🟢 **Active** | **2941** | 40.3% | Online and streaming globally. |
 | 🔵 **Local ISP / BDIX** | **128** | 1.8% | Local Bangladeshi ISP servers. Working perfectly if you are on that ISP. |
-| 🟡 **Geo-Blocked** | **661** | 9.2% | Stream is online but restricted to specific countries. |
-| 🔴 **Down / Error** | **3532** | 48.9% | Server offline, timed out, or returning errors globally. |
-| 📺 **Total Tested** | **7221** | 100% | Total channels in the playlist. |
+| 🟡 **Geo-Blocked** | **679** | 9.3% | Stream is online but restricted to specific countries. |
+| 🔴 **Down / Error** | **3546** | 48.6% | Server offline, timed out, or returning errors globally. |
+| 📺 **Total Tested** | **7294** | 100% | Total channels in the playlist. |
 
 <details>
 <summary><b>Show Visual Chart 📊</b></summary>
 
 ```mermaid
 pie title IPTV Channel Status Breakdown
-    "Active (🟢)" : 2900
+    "Active (🟢)" : 2941
     "Local ISP/BDIX (🔵)" : 128
-    "Geo-Blocked (🟡)" : 661
-    "Down (🔴)" : 3532
+    "Geo-Blocked (🟡)" : 679
+    "Down (🔴)" : 3546
 ```
 </details>
 <!-- STATS:END -->
